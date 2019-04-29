@@ -1,5 +1,5 @@
 # ToolsPlus
-Thank you for choosing to use ToolsPlus! Please refer to the pages in the wiki to better your understanding of what ToolsPlus is and how it works.
+Thank you for choosing to use Tools+! Please refer to the pages in the wiki to better your understanding of what Tools+ is and how it works.
 
 ---
 
