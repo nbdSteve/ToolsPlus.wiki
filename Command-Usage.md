@@ -1,4 +1,4 @@
-The base commands for ToolsPlus are: `t+`, `/nt`, `/tool`, `/tools` and `/toolsplus`. 
+The base commands for Tools+ are: `t+`, `/nt`, `/tool`, `/tools` and `/toolsplus`. 
 
 ---
 ### Base / Gui Command
