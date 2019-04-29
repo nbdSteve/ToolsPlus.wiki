@@ -29,10 +29,17 @@ This command is used to give a player a tool based off of the tools.yml configur
 **Arguments**:<br>
 **`/t+ g <player> <tool type> <item : damage value> <type id>`**
 * `<player>`: String, the player who will receive this tool
-* `<tool type>`: String, the type of tool to get from the tools.yml - valid entries are `multi`, `trench`, `sand`, `sell`, `tnt`, `lightning`, `harvester` and `tray`
+* `<tool type>`: String, the type of tool to get from the tools.yml - valid entries are `multi`, `trench`, `sand`, `sell`, `tnt`, `lightning`, `harvester` and `tray`.
 * `<item>`: String, the actual item that will be given to the player, this must be a valid Minecraft item. E.g. `diamond_pickaxe:0`, the `:0` is the damage value.
 * `<type id>`: Integer, data from this configuration section will be used to fill the tool. E.g. `type id = 1` will get the configuration for the first tool for the respective section.
 
-**Multi tools will require a 6th argument, this is the starting radius**
+#### Extended commands
+These are for adding custom modifiers and uses unique to that tool.
+The base command is: **`/t+ g <player> <tool type> <item : damage value> <type id> <starting modifier> <uses>`**
+**Arguments:**<br>
+* `<starting modifier>`: Integer, the modifier to start on, this is the lore-id number from the configuration.
+* `<uses>`: Integer, if the tool has uses, this will set the starting uses to be this number.
+Both of these arguments can be left out, they will just default back to what is set in the configuration for that tool.
+
 
 ---
