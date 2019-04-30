@@ -3,28 +3,28 @@ The base commands for Tools+ are: `t+`, `/nt`, `/tool`, `/tools` and `/toolsplus
 ---
 ### Base / Gui Command
 **`/t+`**, **`/nt`**, **`/tool`**, **`/tools`**, **`/toolsplus`**<br>
-**Permission**: toolsplus.gui<br>
+**Permission**: tools+.gui<br>
 Will open the purchase tools gui for the player who issued the command.
 
 ---
 
 ### Help Command
 **`/t+ h`**, **`/t+ help`**<br>
-**Permission**: toolsplus.help<br>
+**Permission**: tools+.help<br>
 Will send the player who issued the command the help message from the messages.yml.
 
 ---
 
 ### Reload Command
 **`/t+ r`**, **`/t+ reload`**<br>
-**Permission**: toolsplus.admin<br>
+**Permission**: tools+.admin<br>
 Will reload all of the configuration files and internal maps associated with the plugin.
 
 ---
 
 ### Give Command
 **`/t+ g`**, **`/t+ give`**<br>
-**Permission**: toolsplus.admin<br>
+**Permission**: tools+.admin<br>
 This command is used to give a player a tool based off of the tools.yml configuration.<br>
 **Arguments**:<br>
 **`/t+ g <player> <tool type> <item : damage value> <type id>`**
