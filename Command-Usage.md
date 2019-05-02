@@ -1,5 +1,8 @@
 The base commands for Tools+ are: `grace` and `/sotw`. 
 
+**Bypass permission**: grace.bypass<br>
+This will bypass the event checks done by the plugin, players with this permission will be allowed to place TNT. However, the explosions will still be cancelled.
+
 ---
 ### Base / Grace Timer Query Command
 **`/grace`**, **`/sotw`**<br>
