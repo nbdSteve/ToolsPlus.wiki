@@ -1,47 +1,43 @@
-The base commands for Tools+ are: `grace` and `/sotw`. 
-
-**Bypass permission**: grace.bypass<br>
-This will bypass the event checks done by the plugin, players with this permission will be allowed to place TNT. However, the explosions will still be cancelled.
+The base commands for Tools+ are: `/t+`, `/nt`, `/tool`, `/tool+`, `/tools`, `/tools+` and `/toolsplus`. 
 
 ---
-### Base / Grace Timer Query Command
-**`/grace`**, **`/sotw`**<br>
-**Permission**: grace.use<br>
-Will send the player who issued the command a message with the formatted grace timer remaining.
+### Base / Gui Command
+**`/t+`**, **`/nt`**, **`/tool`**, **`/tool+`**, **`/tools`**, **`/tools+`**, **`/toolsplus`**<br>
+**Permission**: tools+.gui<br>
+Will open the purchase tools Gui for the player who issued the command.
 
 ---
 
 ### Help Command
-**`/grace h`**, **`/grace help`**<br>
-**Permission**: grace.help<br>
+**`/t+ h`**, **`/t+ help`**<br>
+**Permission**: tools+.help<br>
 Will send the player who issued the command the help message from the messages.yml.
 
 ---
 
 ### Reload Command
-**`/grace r`**, **`/grace reload`**<br>
-**Permission**: grace.admin<br>
-Will reload all of the plugin configuration files.
+**`/t+ r`**, **`/t+ reload`**<br>
+**Permission**: tools+.admin<br>
+Will reload all of the configuration files and internal maps associated with the plugin.
 
 ---
 
-### Grace Start Command
-**`/grace start`**<br>
-**Permission**: grace.admin<br>
-Will start the grace period, this will cause the counter to start counting down.
+### Give Command
+**`/t+ g`**, **`/t+ give`**<br>
+**Permission**: tools+.admin<br>
+This command is used to give a player a tool based off of the respective tools.yml / wands.yml configuration.<br>
+**Arguments**:<br>
+**`/nt g <player> <tool type> <item : damage value> <type id>`**
+* `<player>`: String, the player who will receive this tool
+* `<tool type>`: String, the type of tool to get from the tools.yml - valid entries are `multi`, `trench`, `sand`, `sell`, `tnt`, `lightning`, `harvester` and `tray`
+* `<item>`: String, the actual item that will be given to the player, this must be a valid Minecraft item. E.g. `diamond_pickaxe:0`, the `:0` is the damage value.
+* `<type id>`: Integer, data from this configuration section will be used to fill the tool. E.g. `type id = 1` will get the configuration for the first tool for the respective section.
 
----
+**Additional Arguments**:<br>
+**`/nt g <player> <tool type> <item : damage value> <type id> <starting modifier> <starting uses>`**
+* `<starting modifier>`: Integer, if the tool has active modifiers you can set the starting using this argument, this will override the configuration file.
+* `<starting uses>`: Integer, this applies to all of the wands, you can set the starting uses using this argument, this will override the configuration file.
 
-### Grace Stop Command
-**`/grace stop`**<br>
-**Permission**: grace.admin<br>
-Will stop the grace period, this will cause the counter to stop counting down. The current timer will pause.
-
----
-
-### Grace Toggle Command
-**`/grace t`**, **`/grace toggle`**<br>
-**Permission**: grace.admin<br>
-Will toggle the grace period, this will cause the counter to start / stop counting down based on the current state of the grace period.
+**These arguments can be left as null if you do not want to change anything. For wands without modifiers make the starting uses argument the 6th rather than 7th entry in the command.**
 
 ---
