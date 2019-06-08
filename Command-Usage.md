@@ -27,14 +27,14 @@ Will reload all of the configuration files and internal maps associated with the
 **Permission**: tools+.admin<br>
 This command is used to give a player a tool based off of the respective tools.yml / wands.yml configuration.<br>
 **Arguments**:<br>
-**`/nt g <player> <tool type> <item : damage value> <type id>`**
+**`/t+ g <player> <tool type> <item : damage value> <type id>`**
 * `<player>`: String, the player who will receive this tool
 * `<tool type>`: String, the type of tool to get from the tools.yml - valid entries are `multi`, `trench`, `sand`, `sell`, `tnt`, `lightning`, `harvester`, `aqua`, `smelt`, `chunk` and `tray`
 * `<item>`: String, the actual item that will be given to the player, this must be a valid Minecraft item. E.g. `diamond_pickaxe:0`, the `:0` is the damage value.
 * `<type id>`: Integer, data from this configuration section will be used to fill the tool. E.g. `type id = 1` will get the configuration for the first tool for the respective section.
 
 **Additional Arguments**:<br>
-**`/nt g <player> <tool type> <item : damage value> <type id> <starting modifier> <starting uses>`**
+**`/t+ g <player> <tool type> <item : damage value> <type id> <starting modifier> <starting uses>`**
 * `<starting modifier>`: Integer, if the tool has active modifiers you can set the starting using this argument, this will override the configuration file.
 * `<starting uses>`: Integer, this applies to all of the wands, you can set the starting uses using this argument, this will override the configuration file.
 
