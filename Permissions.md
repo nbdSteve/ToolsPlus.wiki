@@ -24,7 +24,7 @@ gui-permissions: false
 Permission nodes to buy each tool are based off of the tool ID in the **purchase-gui.yml** not the tools.yml / wands.yml
 
 * Trench Tool purchase Gui: `tools+.gui.trench`
-  * Trench tool with ID 1 in the purchase-gui.yml file: `tools+.gui.trench.1`
+  * Trench tool with ID 1 in the purchase-gui.yml file: `tools+.gui.trench.1`<br>
   *This permission is the same for more tools, and different tool types, just substitute trench with the respective tool type.*
 * Multi Tool purchase Gui: `tools+.gui.multi`
 * Tray Tool purchase Gui: `tools+.gui.tray`
