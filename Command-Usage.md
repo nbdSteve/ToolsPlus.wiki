@@ -1,43 +1,102 @@
-The base commands for Tools+ are: `/t+`, `/nt`, `/tool`, `/tool+`, `/tools`, `/tools+` and `/toolsplus`. 
+The base commands for Tools+ are: `/t+`, `/tools`, `/toolsplus`. 
+
+## Basic Commands
 
 ---
-### Base / Gui Command
-**`/t+`**, **`/nt`**, **`/tool`**, **`/tool+`**, **`/tools`**, **`/tools+`**, **`/toolsplus`**<br>
-**Permission**: tools+.gui<br>
-Will open the purchase tools Gui for the player who issued the command.
+### Base Command
+**`/t+`**<br>
+**Default Permission**: tools+.cmd.help<br>
+Displays the help message for the plugin.
 
 ---
 
 ### Help Command
 **`/t+ h`**, **`/t+ help`**<br>
-**Permission**: tools+.help<br>
-Will send the player who issued the command the help message from the messages.yml.
+**Default Permission**: tools+.cmd.help<br>
+Displays the help message for the plugin.
 
 ---
 
 ### Reload Command
 **`/t+ r`**, **`/t+ reload`**<br>
-**Permission**: tools+.admin<br>
+**Default Permission**: tools+.cmd.reload<br>
 Will reload all of the configuration files and internal maps associated with the plugin.
 
 ---
 
 ### Give Command
 **`/t+ g`**, **`/t+ give`**<br>
-**Permission**: tools+.admin<br>
-This command is used to give a player a tool based off of the respective tools.yml / wands.yml configuration.<br>
+**Default Permission**: tools+.cmd.give<br>
 **Arguments**:<br>
-**`/t+ g <player> <tool type> <item : damage value> <type id>`**
-* `<player>`: String, the player who will receive this tool
-* `<tool type>`: String, the type of tool to get from the tools.yml - valid entries are `multi`, `trench`, `sand`, `sell`, `tnt`, `lightning`, `harvester`, `aqua`, `smelt`, `chunk` and `tray`
-* `<item>`: String, the actual item that will be given to the player, this must be a valid Minecraft item. E.g. `diamond_pickaxe:0`, the `:0` is the damage value.
-* `<type id>`: Integer, data from this configuration section will be used to fill the tool. E.g. `type id = 1` will get the configuration for the first tool for the respective section.
+* `<player>`: String, the player who will receive this tool.
+* `<tool name>`: String, this is the name of the tools .yml file in the `tools` folder.
+* `<amount>`: Integer, this can be any number that is greater than 1, if this argument is not set the default amount will be 1.
+This command will give the specified player the desired tool.
+---
 
-**Additional Arguments**:<br>
-**`/t+ g <player> <tool type> <item : damage value> <type id> <starting modifier> <starting uses>`**
-* `<starting modifier>`: Integer, if the tool has active modifiers you can set the starting using this argument, this will override the configuration file.
-* `<starting uses>`: Integer, this applies to all of the wands, you can set the starting uses using this argument, this will override the configuration file.
+## Module Commands
 
-**These arguments can be left as null if you do not want to change anything. For wands without modifiers make the starting uses argument the 6th rather than 7th entry in the command.**
+---
+
+### List Command
+**`/t+ m l`**, **`/t+ module list`**<br>
+**Default Permission**: tools+.module.list<br>
+Lists all of the tool modules installed on the server.
+
+---
+
+### Info Command
+**`/t+ m i`**, **`/t+ module info`**<br>
+**Default Permission**: tools+.module.info<br>
+**Arguments**:<br>
+* `<module name>`: String, the name of the module (e.g. trench).
+Shows relevant information about the specified module.
+
+---
+
+### Reload Command
+**`/t+ m r`**, **`/t+ module reload`**<br>
+**Default Permission**: tools+.module.reload<br>
+**Arguments**:<br>
+* `<module name>`: String, the name of the module to be reloaded (e.g. trench), if this is not specified all modules will be reloaded.
+Reloads the specified module, or all modules if the module name argument is unset.
+
+---
+
+### Install Command
+**`/t+ m ins`**, **`/t+ m add`**, **`/t+ module install`**<br>
+**Default Permission**: tools+.module.install<br>
+**Arguments**:<br>
+* `<module name>`: String, the name of the module to be installed (e.g. trench).
+Installs the specified tool module.
+
+---
+
+### Uninstall Command
+**`/t+ m u`**, **`/t+ m ui`**, **`/t+ m rem`**, **`/t+ m remove`**, **`/t+ module uninstall`**<br>
+**Default Permission**: tools+.module.un-install<br>
+**Arguments**:<br>
+* `<module name>`: String, the name of the module to be uninstalled (e.g. trench).
+Uninstalls the specified tool module.
+
+---
+
+## Tool Commands
+
+---
+
+### List Command
+**`/t+ t`**, **`/t+ tool`**, **`/t+ tools`**<br>
+**Default Permission**: tools+.tool.list<br>
+Lists all of the configured tools that are loaded on the server.
+
+---
+
+### Info Command
+**`/t+ t i`**, **`/t+ tool info`**<br>
+**Default Permission**: tools+.tool.info<br>
+**Arguments**:<br>
+* `<tool name>`: String, the name of the tools .yml file that you want information about (e.g. trench3).
+Shows relevant information about the specified tool.
 
 ---
