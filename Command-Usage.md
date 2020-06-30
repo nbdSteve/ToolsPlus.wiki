@@ -2,7 +2,6 @@ The base commands for Tools+ are: `/t+`, `/tools`, `/toolsplus`.
 
 ## Basic Commands
 
----
 ### Base Command
 **`/t+`**<br>
 **Default Permission**: tools+.cmd.help<br>
@@ -35,8 +34,6 @@ This command will give the specified player the desired tool.
 ---
 
 ## Module Commands
-
----
 
 ### List Command
 **`/t+ m l`**, **`/t+ module list`**<br>
@@ -82,8 +79,6 @@ Uninstalls the specified tool module.
 ---
 
 ## Tool Commands
-
----
 
 ### List Command
 **`/t+ t`**, **`/t+ tool`**, **`/t+ tools`**<br>
