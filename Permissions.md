@@ -1,5 +1,5 @@
 ## Command Permissions
-Please see the [Command Usage](https://github.com/nbdSteve/ToolsPlus/wiki/Command-usage) page of this wiki for permission nodes for each of the plugins commands.
+Please see the [Command Usage](https://github.com/nbdSteve/ToolsPlus/wiki/Command-usage) page of this wiki for permission nodes for each of the plugins commands.<br>
 **NOTE:** As of version 2 all permissions are configurable in the `permissions.yml` file
 
 ---
