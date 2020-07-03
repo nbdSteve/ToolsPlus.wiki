@@ -18,4 +18,13 @@ This is used for defining a tool file, this is for the `type:` section.
 ```yaml
 'tray' # Mines only blocks specified in `config\tray.yml`.
 'trench' # Mines ever block except those specified in `config\trench.yml`.
+'aqua'
+'chunk'
+'sell'
+'sand'
+'harvester'
+'craft'
+'smelt'
+'tnt'
+'lightning'
 ```
